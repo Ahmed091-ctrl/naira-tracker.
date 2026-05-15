@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigeria Crypto Hub — $PROS & BTC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Space Grotesk', sans-serif; }
+        .naira-gradient { background: linear-gradient(135deg, #00ff88 0%, #006400 100%); }
+        .pharos-gradient { background: linear-gradient(135deg, #FFD700 0%, #B8860B 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; }
+        .stat-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1rem; color: #888; }
+        .live-dot { height: 8px; width: 8px; background-color: #00ff88; border-radius: 50%; display: inline-block; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+    </style>
+</head>
+<body class="p-4 max-w-lg mx-auto pb-10">
+
+    <header class="flex justify-between items-center py-6">
+        <div>
+            <h1 class="text-2xl font-bold tracking-tighter">NGN<span class="text-green-500">HUB</span></h1>
+            <p class="text-[10px] text-gray-500">PHAROS NETWORK OFFICIAL PARTNER</p>
+        </div>
+        <div class="flex items-center gap-2 bg-green-950/30 px-3 py-1 rounded-full border border-green-500/20">
+            <span class="live-dot"></span>
+            <span class="text-[10px] font-bold text-green-500">LIVE MARKET</span>
+        </div>
+    </header>
+
+    <div class="glass-card p-6 mb-4 relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl font-bold">₦</div>
+        <p class="stat-label">Bitcoin / Naira Price</p>
+        <h2 class="text-4xl font-bold my-2">₦111,517,870</h2>
+        <div class="flex items-center gap-2">
+            <span class="text-green-500 text-sm font-bold">+3.15% (24h)</span>
+            <span class="text-gray-600 text-xs">Source: P2P Avg</span>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="glass-card p-4 border-l-4 border-yellow-500">
+            <p class="stat-label">Pharos ($PROS)</p>
+            <p class="text-xl font-bold">$0.75</p>
+            <p class="text-[10px] text-yellow-600">L1 Mainnet Live</p>
+        </div>
+        <div class="glass-card p-4 border-l-4 border-blue-500">
+            <p class="stat-label">ETH Gas Fee</p>
+            <p class="text-xl font-bold">18 Gwei</p>
+            <p class="text-[10px] text-blue-600">Low Congestion</p>
+        </div>
+    </div>
+
+    <div class="glass-card p-4 mb-6 text-center">
+        <p class="stat-label mb-3">Market Sentiment Index</p>
+        <img src="https://alternative.me/crypto/fear-and-greed-index.png" alt="Fear and Greed Index" class="rounded-lg border border-gray-800">
+    </div>
+
+    <h3 class="stat-label mb-4 px-2">Secure Trade Links</h3>
+    <div class="space-y-3">
+        <a href="YOUR_BYBIT_LINK" class="flex justify-between items-center glass-card p-4 hover:border-yellow-500 transition-all">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-yellow-500 rounded-lg flex items-center justify-center text-black font-bold">B</div>
+                <div>
+                    <p class="font-bold">Bybit Exchange</p>
+                    <p class="text-[10px] text-gray-500">Best for Pharos ($PROS) Trading</p>
+                </div>
+            </div>
+            <span class="text-yellow-500">→</span>
+        </a>
+
+        <a href="YOUR_BINANCE_LINK" class="flex justify-between items-center glass-card p-4 hover:border-yellow-500 transition-all">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#F3BA2F] rounded-lg flex items-center justify-center text-black font-bold">BN</div>
+                <div>
+                    <p class="font-bold">Binance Nigeria</p>
+                    <p class="text-[10px] text-gray-500">Lowest Fees for NGN P2P</p>
+                </div>
+            </div>
+            <span class="text-yellow-500">→</span>
+        </a>
+    </div>
+
+    <footer class="mt-10 text-center text-[9px] text-gray-600 leading-relaxed px-6">
+        <p>© 2026 Alkali Venture Hub. Trading crypto carries risk. Always DYOR. High-fidelity data provided by CoinGecko.</p>
+    </footer>
+
+</body>
+</html>
